@@ -1,0 +1,6 @@
+
+
+DoCO, the Document Components Ontology v1.3 -- [https://sparontologies.github.io/doco/current/doco.html](https://sparontologies.github.io/doco/current/doco.html) ([Archived](https://web.archive.org/web/20240409225451/https://sparontologies.github.io/doco/current/doco.html))
+* See corresponding article in the Semantic Web Journal: Constantin et al., _The Document Components Ontology (DoCO)_ (Feb. 6, 2015), [PDF](https://www.semantic-web-journal.net/system/files/swj1016_0.pdf) ([Archived PDF](https://web.archive.org/web/20240409232959/https://www.semantic-web-journal.net/system/files/swj1016_0.pdf)).
+
+The Pattern Ontology v1.4.2 -- [https://sparontologies.github.io/po/current/po.html](https://sparontologies.github.io/po/current/po.html) ([Archived](https://web.archive.org/web/20240409231511/https://sparontologies.github.io/po/current/po.html))
