@@ -1,4 +1,7 @@
 
+### BIBO, the Bibliographic Ontology
+- IRI: http://purl.org/ontology/bibo/
+- Documentation: [https://dcmi.github.io/bibo/](https://dcmi.github.io/bibo/)
 
 ### DoCO, the Document Components Ontology v1.3
 - Documentation: [https://sparontologies.github.io/doco/current/doco.html](https://sparontologies.github.io/doco/current/doco.html) ([Archived](https://web.archive.org/web/20240409225451/https://sparontologies.github.io/doco/current/doco.html))
