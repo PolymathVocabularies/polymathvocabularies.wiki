@@ -2,6 +2,7 @@
 ### BIBO, the Bibliographic Ontology
 - IRI: http://purl.org/ontology/bibo/
 - Documentation: [https://dcmi.github.io/bibo/](https://dcmi.github.io/bibo/)
+- Download link: [https://www.dublincore.org/specifications/bibo/bibo/bibo.rdf.xml#](https://www.dublincore.org/specifications/bibo/bibo/bibo.rdf.xml#)
 
 ### DoCO, the Document Components Ontology v1.3
 - Documentation: [https://sparontologies.github.io/doco/current/doco.html](https://sparontologies.github.io/doco/current/doco.html) ([Archived](https://web.archive.org/web/20240409225451/https://sparontologies.github.io/doco/current/doco.html))
